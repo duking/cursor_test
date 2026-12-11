@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-10",
+  "lastUpdated": "2026-12-11",
   "daily": [
     {
       "date": "2026-06-17",
@@ -1584,6 +1584,15 @@
       "userIncomplete": false,
       "repoGrowthRate": 35.07,
       "userGrowthRate": 35.94
+    },
+    {
+      "date": "2026-12-11",
+      "repos": 233479,
+      "users": 175798,
+      "repoIncomplete": false,
+      "userIncomplete": false,
+      "repoGrowthRate": -2.89,
+      "userGrowthRate": 4.2
     }
   ]
 }
